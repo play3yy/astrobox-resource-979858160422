@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "979858160422",
+    "restype": "watchface",
+    "name": "腕上台球桌",
+    "description": "原生台球，有更流畅的台球体验，更强大的ai对手\n适配固件:小米手环9pro 3.1.190版本\nbug反馈加QQ群:956806812",
+    "preview": [
+      "media/62434.png",
+      "media/62435.png",
+      "media/62399.png"
+    ],
+    "icon": "media/62573.png",
+    "cover": "media/62575.jpg",
+    "author": [
+      {
+        "name": "play3",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/台球.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
